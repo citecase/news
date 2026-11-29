@@ -2,6 +2,11 @@
 
 | Date | Source | Title | Link |
 | :--- | :--- | :--- | :--- |
+| Sun, 29 Nov 2026 14:48:44 GMT | **LiveLaw** | Constitution (132nd Amendment) Bill & Delimitation Second Bill 2026 To Be Introduced In Lok Sabha Tomorrow | [Read More](https://www.livelaw.in/top-stories/constitution-132nd-amendment-bill-delimitation-second-bill-2026-to-be-introduced-in-lok-sabha-tomorrow-560482) |
+| Sun, 29 Nov 2026 14:30:56 GMT | **LiveLaw** | India's High Courts Need More Judges. But Do They Need More Temporary Judges? | [Read More](https://www.livelaw.in/articles/india-high-courts-need-more-judges-need-more-temporary-judges-560416) |
+| Sun, 29 Nov 2026 13:18:33 GMT | **LiveLaw** | Programme Manager Vacancy At West Bengal National University Of Juridical Sciences | [Read More](https://www.livelaw.in/job-updates/programme-manager-vacancy-at-west-bengal-national-university-of-juridical-sciences-560480) |
+| Sun, 29 Nov 2026 11:53:48 GMT | **LiveLaw** | CCPA Imposes ₹1 Lakh Penalty On Shangri-La Eros For Automatically Levying Service Charge On Restaurant Bills | [Read More](https://www.livelaw.in/consumer-cases/ccpa-imposes-1-lakh-penalty-on-shangri-la-eros-for-automatically-levying-service-charge-on-restaurant-bills-560479) |
+| Sun, 29 Nov 2026 11:30:50 GMT | **Verdictum** | Government Ban On TikTok App Does Not Make Mark Available To Others: Delhi High Court | [Read More](https://www.verdictum.in/delhi-high-court/tiktok-ltd-v-sandeep-singh-govt-ban-on-tiktok-app-sewing-machine-maker-1626698) |
 | Sun, 29 Nov 2026 09:55:14 GMT | **LiveLaw** | Thiruparankundram Deepathoon: Does Supreme Court's One-Time Permission Satisfy Tests For Interim Relief? | [Read More](https://www.livelaw.in/articles/thiruparankundram-deepathoon-does-supreme-courts-one-time-permission-satisfy-tests-for-interim-relief-560478) |
 | Sun, 29 Nov 2026 09:31:20 GMT | **LiveLaw** | Algorithmic Justice In Tax Administration | [Read More](https://www.livelaw.in/articles/algorithmic-justice-tax-administration-560418) |
 | Sun, 29 Nov 2026 09:00:38 GMT | **Verdictum** | Strong Suspicion Regarding Accused’s Involvement Is Sufficient To Negate Plea Of Discharge Even In Absence Of Prima Facie Material: Kerala High Court Reiterates | [Read More](https://www.verdictum.in/kerala-high-court/pm-rajan-v-state-of-kerala-2026ker87764-suspicion-accused-involvement-plea-discharge-1626697) |
