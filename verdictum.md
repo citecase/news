@@ -2,6 +2,7 @@
 
 | Date | Source | Title | Link |
 | :--- | :--- | :--- | :--- |
+| Sun, 06 Dec 2026 15:00:13 GMT | **Verdictum** | Interest On Statutory Interest Can Be Awarded In Cases Of Inordinate Delay In Income Tax Refund: Supreme Court | [Read More](https://www.verdictum.in/supreme-court/2026-insc-1315-union-of-india-ors-v-kanhaiya-lal-1627177) |
 | Sun, 06 Dec 2026 13:43:48 GMT | **LiveLaw** | Mamata Banerjee Moves Supreme Court To Intervene In Challenge To Election Commissioners Appointment Act | [Read More](https://www.livelaw.in/top-stories/mamata-banerjee-moves-supreme-court-to-intervene-in-challenge-to-election-commissioners-appointment-act-561385) |
 | Sun, 06 Dec 2026 13:30:28 GMT | **Verdictum** | Gross Violation Of Judicial Propriety: Calcutta High Court Pulls Up Judge For Copy Pasting From Earlier Judgment | [Read More](https://www.verdictum.in/calcutta-high-court/ms-andaman-timber-industries-ltd-v-collector-land-acquisition-and-another-2026chc-pb143-db-1627176) |
 | Sun, 06 Dec 2026 12:00:22 GMT | **Verdictum** | Writ Of Mandamus Cannot Ordinarily Be Used To Secure Specific Performance Of Tender Contract Or Determinable Damages: Supreme Court | [Read More](https://www.verdictum.in/supreme-court/seclink-technologies-corporation-v-state-of-maharashtra-and-others-2026-insc-1316-1627175) |
