@@ -2,6 +2,7 @@
 
 | Date | Source | Title | Link |
 | :--- | :--- | :--- | :--- |
+| Mon, 07 Dec 2026 08:35:07 +0530 | **Bar & Bench** | Mamata Banerjee moves Supreme Court to be made party in Election Commissioners appointment case; flags impact on delimitation | [Read More](https://www.barandbench.com/news/litigation/mamata-banerjee-moves-supreme-court-to-be-made-party-in-election-commissioners-appointment-case-flags-impact-on-delimitation) |
 | Sun, 06 Dec 2026 15:00:13 GMT | **Verdictum** | Interest On Statutory Interest Can Be Awarded In Cases Of Inordinate Delay In Income Tax Refund: Supreme Court | [Read More](https://www.verdictum.in/supreme-court/2026-insc-1315-union-of-india-ors-v-kanhaiya-lal-1627177) |
 | Sun, 06 Dec 2026 13:43:48 GMT | **LiveLaw** | Mamata Banerjee Moves Supreme Court To Intervene In Challenge To Election Commissioners Appointment Act | [Read More](https://www.livelaw.in/top-stories/mamata-banerjee-moves-supreme-court-to-intervene-in-challenge-to-election-commissioners-appointment-act-561385) |
 | Sun, 06 Dec 2026 13:30:28 GMT | **Verdictum** | Gross Violation Of Judicial Propriety: Calcutta High Court Pulls Up Judge For Copy Pasting From Earlier Judgment | [Read More](https://www.verdictum.in/calcutta-high-court/ms-andaman-timber-industries-ltd-v-collector-land-acquisition-and-another-2026chc-pb143-db-1627176) |
