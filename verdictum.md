@@ -2,6 +2,9 @@
 
 | Date | Source | Title | Link |
 | :--- | :--- | :--- | :--- |
+| Fri, 18 Dec 2026 03:27:27 GMT | **LiveLaw** | NLU Delhi's Journal Of Constitutional Law And Theory Invites Submissions For Inaugural Volume | [Read More](https://www.livelaw.in/lawschool/call-for-papers/nlu-delhis-journal-of-constitutional-law-and-theory-invites-submissions-for-inaugural-volume-deadline-january-31-563118) |
+| Fri, 18 Dec 2026 03:03:11 GMT | **LiveLaw** | HNLU Raipur Signs Academic Collaboration Agreement With Seattle University School Of Law, To Promote Joint Research And Faculty Exchanges | [Read More](https://www.livelaw.in/lawschool/news/hnlu-raipur-signs-academic-collaboration-agreement-seattle-university-school-law-563117) |
+| Fri, 18 Dec 2026 03:00:40 GMT | **LiveLaw** | Whom He Could Pick On: Police Power In God Of Small Things And India Today | [Read More](https://www.livelaw.in/articles/police-power-god-of-small-things-india-today-563054) |
 | Thu, 17 Dec 2026 18:25:33 GMT | **LiveLaw** | Supreme Court Daily Round-Up : December 17, 2026 | [Read More](https://www.livelaw.in/top-stories/supreme-court-daily-round-up-december-17-2026-563104) |
 | Thu, 17 Dec 2026 18:15:32 GMT | **LiveLaw** | LiveLaw High Courts Daily Highlights: December 17, 2026 | [Read More](https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-17-2026-563095) |
 | Thu, 17 Dec 2026 18:03:52 GMT | **LiveLaw** | LiveLaw Daily - Kangana Ranaut - Gauri Lankesh - Mahesh Jethmalani - Gujarat Bulldozers & More | [Read More](https://www.livelaw.in/podcast/kangana-ranaut-sudhir-chaudhary-nlu-bci-gauri-lankesh-news-clat-judiciary-upsc-news-india-acp-vivek-bhagat-fir-563116) |
