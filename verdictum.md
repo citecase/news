@@ -2,6 +2,9 @@
 
 | Date | Source | Title | Link |
 | :--- | :--- | :--- | :--- |
+| Sun, 20 Dec 2026 15:00:15 GMT | **Verdictum** | Legal Officer (Contractual) Vacancy At Amravati Divisional Commissioner Office | [Read More](https://www.verdictum.in/job-updates/amravati-divisional-commissioner-office-1628102) |
+| Sun, 20 Dec 2026 14:30:32 GMT | **LiveLaw** | When Digital Evidence Becomes Resource Problem | [Read More](https://www.livelaw.in/lawschool/articles/digital-evidence-becomes-resource-problem-563240) |
+| Sun, 20 Dec 2026 14:11:36 GMT | **LiveLaw** | MPSLSA Conducts 40-Hour Mediation Training Programme For Advocates In Jabalpur And Indore | [Read More](https://www.livelaw.in/news-updates/mpslsa-conducts-40-hour-mediation-training-programme-advocates-jabalpur-indore-563428) |
 | Sun, 20 Dec 2026 13:51:26 GMT | **LiveLaw** | CLAT UG 2027: Plea In Jharkhand High Court Challenges Final Answer Key, Seeks Fresh Evaluation | [Read More](https://www.livelaw.in/high-court/jharkhand-high-court/clat-ug-2027-plea-in-jharkhand-high-court-challenges-final-answer-key-seeks-fresh-evaluation-563424) |
 | Sun, 20 Dec 2026 13:30:00 GMT | **Verdictum** | NDAs Cannot Restrain Employees From Truthful Disclosure To Commission: SC Constitutes Panel Headed By Justice Chelameswar To Inquire Into Vantara After SIT Report | [Read More](https://www.verdictum.in/supreme-court/karanartham-viramah-foundation-v-union-of-india-vantara-animals-anant-ambani-1628134) |
 | Sun, 20 Dec 2026 12:30:47 GMT | **LiveLaw** | LiveLaw Gauhati High Court Monthly Digest: November 2026 | [Read More](https://www.livelaw.in/high-court/gauhati-high-court/gauhati-high-court-monthly-digest-november-2026-563296) |
