@@ -2,6 +2,8 @@
 
 | Date | Source | Title | Link |
 | :--- | :--- | :--- | :--- |
+| Sat, 26 Dec 2026 03:01:09 GMT | **LiveLaw** | Use Of Word 'Jihadi' Doesn't By Itself Constitute Insult To Muslim Community: Karnataka High Court Quashes FIR Over Facebook Post | [Read More](https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-use-term-jihadi-social-media-post-dies-insult-muslim-community-564084) |
+| Sat, 26 Dec 2026 02:30:34 GMT | **LiveLaw** | Karnataka High Court Permits Prajwal Revanna To Recall Victim, Another Witness For Cross-Examination In Rape Case | [Read More](https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-prajwal-revanna-permitted-recall-two-witness-cross-examination-564081) |
 | Fri, 25 Dec 2026 18:36:55 GMT | **LiveLaw** | LiveLaw High Courts Daily Highlights: December 25, 2026 | [Read More](https://www.livelaw.in/high-court/high-courts-daily-highlights-december-25-2026-564082) |
 | Fri, 25 Dec 2026 17:54:25 GMT | **LiveLaw** | Bombay High Court Full Bench Allows Married Woman To Terminate 23-Week Pregnancy Denied Earlier For Want Of Divorce Decree | [Read More](https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-full-bench-allows-woman-to-terminate-23-week-pregnancy-denied-earlier-for-want-of-divorce-decree-564068) |
 | Fri, 25 Dec 2026 15:00:38 GMT | **LiveLaw** | Can Married Woman Facing Cruelty Be Denied Termination Of Pregnancy For Want Of Divorce Decree?: Bombay High Court Remarks | [Read More](https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-termination-of-pregnancy-cruelty-divorce-564045) |
