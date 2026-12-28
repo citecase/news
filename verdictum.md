@@ -2,6 +2,7 @@
 
 | Date | Source | Title | Link |
 | :--- | :--- | :--- | :--- |
+| Mon, 28 Dec 2026 01:55:29 GMT | **LiveLaw** | PCS Recruitment Row: Punjab & Haryana High Court Orders CBI Preliminary Inquiry Into PPSC Selection | [Read More](https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-orders-cbi-preliminary-inquiry-into-ppsc-selection-564183) |
 | Sun, 27 Dec 2026 18:22:16 GMT | **LiveLaw** | BREAKING-Punjab & Haryana High Court Quashes Order Allowing Jailed MP Amritpal Singh's Parole To Attend Parliament | [Read More](https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-quashes-order-allowing-jailed-mp-amritpal-singh-to-attend-parliament-564180) |
 | Sun, 27 Dec 2026 17:39:02 GMT | **LiveLaw** | Rubel Sheikh 'Encounter' Killing: Calcutta High Court Rejects Second Post-Mortem Plea, Calls Complaint An 'Afterthought' | [Read More](https://www.livelaw.in/top-stories/rubel-sheikh-encounter-killing-calcutta-high-court-rejects-second-post-mortem-plea-calls-complaint-an-afterthought-564179) |
 | Sun, 27 Dec 2026 17:26:59 GMT | **LiveLaw** | Punjab & Haryana High Court Reserves Order On Govt Plea Challenging MP Amritpal's Parole To Attend Parliament Session | [Read More](https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-reserves-plea-challenging-mp-amritpals-parole-to-attend-parliament-session-564171) |
