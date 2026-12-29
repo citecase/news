@@ -2,6 +2,9 @@
 
 | Date | Source | Title | Link |
 | :--- | :--- | :--- | :--- |
+| Tue, 29 Dec 2026 03:39:28 GMT | **LiveLaw** | Mere Non-Disclosure Of Criminal Cases Ending In Acquittal Or Discharge Can't Automatically Justify Termination : Delhi High Court | [Read More](https://www.livelaw.in/high-court/delhi-high-court/mere-non-disclosure-of-criminal-cases-ending-in-acquittal-or-discharge-cant-automatically-justify-termination-delhi-high-court-564278) |
+| Tue, 29 Dec 2026 03:31:12 GMT | **LiveLaw** | LiveLaw Madras High Court Weekly Roundup: December 21 - December 27, 2026 | [Read More](https://www.livelaw.in/high-court/madras-high-court/madras-high-court-weekly-roundup-december-21-to-december-27-2026-564226) |
+| Tue, 29 Dec 2026 02:31:04 GMT | **LiveLaw** | A Guide Without Light – India's Commercial Substance Quandary | [Read More](https://www.livelaw.in/articles/guide-without-light-india-commercial-substance-quandary-564277) |
 | Mon, 28 Dec 2026 19:57:08 GMT | **LiveLaw** | LiveLaw High Courts Daily Highlights: December 28, 2026 | [Read More](https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-28-2026-564268) |
 | Mon, 28 Dec 2026 16:42:43 GMT | **LiveLaw** | UP LT Grade Teacher Recruitment Prima Facie Not In Accordance With Law: High Court Puts Written Exam Result On Hold Over Disability Quota | [Read More](https://www.livelaw.in/high-court/allahabad-high-court/up-lt-grade-teacher-recruitment-result-hold-disability-quota-allahabad-hc-564267) |
 | Mon, 28 Dec 2026 16:00:38 GMT | **Verdictum** | Chief Manager (Legal) Vacancy At Madras Fertilizers Limited (MFL) | [Read More](https://www.verdictum.in/job-updates/madras-fertilizers-limited-1628610) |
