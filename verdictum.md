@@ -2,6 +2,7 @@
 
 | Date | Source | Title | Link |
 | :--- | :--- | :--- | :--- |
+| Thu, 31 Dec 2026 07:30:00 +0530 | **Bar & Bench** | Former Supreme Court Justice Satish Chandra Sharma appointed Chairperson of Delimitation Commission | [Read More](https://www.barandbench.com/news/former-supreme-court-justice-satish-chandra-sharma-appointed-chairperson-of-delimitation-commission) |
 | Wed, 30 Dec 2026 19:27:22 GMT | **LiveLaw** | Centre Appoints Ex-SC Judge Satish Chandra Sharma As Chairperson Of Delimitation Commission | [Read More](https://www.livelaw.in/top-stories/centre-appoints-ex-sc-judge-satish-chandra-sharma-as-chairperson-of-delimitation-commission-564443) |
 | Wed, 30 Dec 2026 17:55:50 GMT | **LiveLaw** | Filing Second Habeas Corpus Plea On Grounds Available During First Petition An Abuse Of Process: Allahabad High Court Imposes ₹20K Costs | [Read More](https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-second-habeas-corpus-plea-abuse-process-rs20k-costs-564442) |
 | Wed, 30 Dec 2026 16:34:03 GMT | **LiveLaw** | Allahabad High Court Asks Its Administrative Side To Examine Plea For Introducing Caveat Mechanism In Criminal Cases | [Read More](https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-plea-caveat-mechanism-criminal-cases-564441) |
